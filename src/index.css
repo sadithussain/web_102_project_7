@@ -1,0 +1,294 @@
+/* --- Global Styles --- */
+:root {
+  --primary-dark: #1a1a1a;
+  --secondary-dark: #242424;
+  --text-light: #f4f4f4;
+  --text-muted: #ccc;
+  --accent-color: #535bf2;
+  --accent-color-hover: #747bff;
+  --border-color: #444;
+}
+
+body {
+  margin: 0;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto,
+    Helvetica, Arial, sans-serif;
+  background-color: var(--primary-dark);
+  color: var(--text-light);
+}
+
+a {
+  text-decoration: none;
+  color: var(--accent-color);
+  transition: color 0.2s ease;
+}
+
+a:hover {
+  color: var(--accent-color-hover);
+}
+
+h1,
+h2,
+h3 {
+  color: #fff;
+  margin-top: 0;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+}
+
+/* --- App Layout & Nav --- */
+.App-nav {
+  display: flex;
+  gap: 1.5rem;
+  padding: 1.5rem 2rem;
+  background-color: var(--secondary-dark);
+  border-bottom: 1px solid var(--border-color);
+}
+
+.App-nav a {
+  font-size: 1.1rem;
+  font-weight: 500;
+  color: var(--text-light);
+}
+
+.App-nav a:hover {
+  color: var(--accent-color-hover);
+}
+
+main {
+  max-width: 900px;
+  margin: 2rem auto;
+  padding: 0 1rem;
+}
+
+/* --- Home Page --- */
+.Home {
+  text-align: center;
+  padding-top: 2rem;
+}
+
+.Home img {
+  max-width: 400px;
+  margin-top: 2rem;
+}
+
+/* --- Create Hero Form --- */
+.CreateHero {
+  background: var(--secondary-dark);
+  padding: 2rem;
+  border-radius: 8px;
+}
+
+.form-group {
+  margin-bottom: 1.5rem;
+}
+
+.form-group label {
+  display: block;
+  margin-bottom: 0.5rem;
+  font-weight: 500;
+}
+
+.form-group input[type="text"],
+.form-group input[type="number"] {
+  width: 100%;
+  padding: 0.75rem;
+  font-size: 1rem;
+  background: var(--primary-dark);
+  border: 1px solid var(--border-color);
+  color: var(--text-light);
+  border-radius: 4px;
+  box-sizing: border-box; /* Important for 100% width */
+}
+
+.radio-group h3 {
+  margin-bottom: 0.75rem;
+}
+
+.radio-option {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  margin-bottom: 0.5rem;
+}
+
+.radio-option label {
+  font-weight: normal;
+  margin-bottom: 0;
+}
+
+.radio-option input[type="radio"] {
+  accent-color: var(--accent-color);
+  width: 1rem;
+  height: 1rem;
+}
+
+.submit-btn {
+  display: block;
+  width: 100%;
+  padding: 0.75rem;
+  font-size: 1.1rem;
+  font-weight: bold;
+  color: #fff;
+  background-color: var(--accent-color);
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+  margin-top: 2rem;
+}
+
+.submit-btn:hover {
+  background-color: var(--accent-color-hover);
+}
+
+/* --- Hero Gallery --- */
+.HeroGallery h1 {
+  text-align: center;
+  margin-bottom: 2rem;
+}
+
+.gallery-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 1.5rem;
+}
+
+.hero-card {
+  background: var(--secondary-dark);
+  border: 1px solid var(--border-color);
+  border-radius: 8px;
+  padding: 1.5rem;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.hero-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.3);
+}
+
+.hero-card h3 {
+  color: var(--accent-color-hover);
+  margin-bottom: 0.5rem;
+}
+
+.hero-card p {
+  margin: 0.25rem 0;
+  color: var(--text-muted);
+}
+
+/* --- New Styles for Edit/Delete Buttons --- */
+
+.edit-btn {
+  width: 100%;
+  padding: 0.5rem;
+  font-size: 0.9rem;
+  font-weight: bold;
+  color: #fff;
+  background-color: var(--accent-color);
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+  margin-top: 1rem;
+}
+
+.edit-btn:hover {
+  background-color: var(--accent-color-hover);
+}
+
+.delete-btn {
+  display: block;
+  width: 100%;
+  padding: 0.75rem;
+  font-size: 1.1rem;
+  font-weight: bold;
+  color: #fff;
+  background-color: #e53e3e; /* Red color */
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+  margin-top: 1rem;
+}
+
+.delete-btn:hover {
+  background-color: #c53030; /* Darker red */
+}
+
+/* --- Hero Gallery Card --- */
+.hero-card {
+  background: var(--secondary-dark);
+  border: 1px solid var(--border-color);
+  border-radius: 8px;
+  padding: 1.5rem;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+  display: flex; /* Helps align the edit button */
+  flex-direction: column; /* Stacks card content */
+}
+
+.hero-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.3);
+}
+
+.hero-card p {
+  margin: 0.25rem 0;
+  color: var(--text-muted);
+}
+
+/* ADD THIS NEW STYLE for the name link */
+.hero-name-link {
+  text-decoration: none;
+}
+
+.hero-name-link h3 {
+  color: var(--accent-color-hover);
+  margin-bottom: 0.5rem;
+  text-decoration: none;
+  transition: color 0.2s ease;
+}
+
+.hero-name-link:hover h3 {
+  color: var(--text-light); /* Make it lighter on hover */
+}
+
+/* Make edit button sit at the bottom */
+.hero-card .edit-btn {
+  margin-top: auto; /* Pushes button to the bottom */
+  padding-top: 0.75rem; /* Give it a bit more padding */
+  padding-bottom: 0.75rem;
+}
+
+/* --- Hero Detail Page --- */
+.HeroDetail {
+  background: var(--secondary-dark);
+  padding: 2rem;
+  border-radius: 8px;
+  text-align: center;
+}
+
+.detail-card {
+  margin-top: 1rem;
+}
+
+.detail-card h2 {
+  color: var(--text-muted);
+}
+
+.detail-card p {
+  color: var(--text-muted);
+  font-size: 0.9rem;
+  margin-top: 1rem;
+}
+
+/* REMOVE THIS, as the button is gone */
+/*
+.detail-card .edit-btn {
+  max-width: 300px;
+  margin: 2rem auto 0;
+}
+*/
